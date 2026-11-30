@@ -12320,5 +12320,1061 @@
       "medical-qa"
     ],
     "featured": false
+  },
+  {
+    "id": "sanggusti-medical-qa-ban",
+    "name": "medical qa ban",
+    "type": "Medical QA",
+    "size": "varies",
+    "task": "medical-qa",
+    "access": "open",
+    "license": "unknown",
+    "hf": "sanggusti/medical-qa-ban",
+    "specialty": [
+      "general-medicine"
+    ],
+    "description": "A medical qa dataset for health AI research and evaluation.",
+    "usecase": "Evaluate and train models on medical question answering tasks.",
+    "tags": [
+      "medical-qa"
+    ],
+    "featured": false
+  },
+  {
+    "id": "faithality-merged-medical-qa",
+    "name": "merged medical qa",
+    "type": "Medical QA",
+    "size": "varies",
+    "task": "medical-qa",
+    "access": "open",
+    "license": "unknown",
+    "hf": "Faithality/merged-medical-qa",
+    "specialty": [
+      "general-medicine"
+    ],
+    "description": "A medical qa dataset for health AI research and evaluation.",
+    "usecase": "Evaluate and train models on medical question answering tasks.",
+    "tags": [
+      "medical-qa"
+    ],
+    "featured": false
+  },
+  {
+    "id": "sanggusti-medical-qa-bug",
+    "name": "medical qa bug",
+    "type": "Medical QA",
+    "size": "varies",
+    "task": "medical-qa",
+    "access": "open",
+    "license": "unknown",
+    "hf": "sanggusti/medical-qa-bug",
+    "specialty": [
+      "general-medicine"
+    ],
+    "description": "A medical qa dataset for health AI research and evaluation.",
+    "usecase": "Evaluate and train models on medical question answering tasks.",
+    "tags": [
+      "medical-qa"
+    ],
+    "featured": false
+  },
+  {
+    "id": "sanggusti-medical-qa-id",
+    "name": "medical qa id",
+    "type": "Medical QA",
+    "size": "varies",
+    "task": "medical-qa",
+    "access": "open",
+    "license": "unknown",
+    "hf": "sanggusti/medical-qa-id",
+    "specialty": [
+      "general-medicine"
+    ],
+    "description": "A medical qa dataset for health AI research and evaluation.",
+    "usecase": "Evaluate and train models on medical question answering tasks.",
+    "tags": [
+      "medical-qa"
+    ],
+    "featured": false
+  },
+  {
+    "id": "sanggusti-medical-qa-jv",
+    "name": "medical qa jv",
+    "type": "Medical QA",
+    "size": "varies",
+    "task": "medical-qa",
+    "access": "open",
+    "license": "unknown",
+    "hf": "sanggusti/medical-qa-jv",
+    "specialty": [
+      "general-medicine"
+    ],
+    "description": "A medical qa dataset for health AI research and evaluation.",
+    "usecase": "Evaluate and train models on medical question answering tasks.",
+    "tags": [
+      "medical-qa"
+    ],
+    "featured": false
+  },
+  {
+    "id": "sanggusti-medical-qa-bjn",
+    "name": "medical qa bjn",
+    "type": "Medical QA",
+    "size": "varies",
+    "task": "medical-qa",
+    "access": "open",
+    "license": "unknown",
+    "hf": "sanggusti/medical-qa-bjn",
+    "specialty": [
+      "general-medicine"
+    ],
+    "description": "A medical qa dataset for health AI research and evaluation.",
+    "usecase": "Evaluate and train models on medical question answering tasks.",
+    "tags": [
+      "medical-qa"
+    ],
+    "featured": false
+  },
+  {
+    "id": "fisherman-001-medical-qa",
+    "name": "medical QA",
+    "type": "Medical QA",
+    "size": "varies",
+    "task": "medical-qa",
+    "access": "open",
+    "license": "unknown",
+    "hf": "fisherman-001/medical_QA",
+    "specialty": [
+      "general-medicine"
+    ],
+    "description": "A medical qa dataset for health AI research and evaluation.",
+    "usecase": "Evaluate and train models on medical question answering tasks.",
+    "tags": [
+      "medical-qa"
+    ],
+    "featured": false
+  },
+  {
+    "id": "sanggusti-medical-qa-ace",
+    "name": "medical qa ace",
+    "type": "Medical QA",
+    "size": "varies",
+    "task": "medical-qa",
+    "access": "open",
+    "license": "unknown",
+    "hf": "sanggusti/medical-qa-ace",
+    "specialty": [
+      "general-medicine"
+    ],
+    "description": "A medical qa dataset for health AI research and evaluation.",
+    "usecase": "Evaluate and train models on medical question answering tasks.",
+    "tags": [
+      "medical-qa"
+    ],
+    "featured": false
+  },
+  {
+    "id": "sanggusti-medical-qa-su",
+    "name": "medical qa su",
+    "type": "Medical QA",
+    "size": "varies",
+    "task": "medical-qa",
+    "access": "open",
+    "license": "unknown",
+    "hf": "sanggusti/medical-qa-su",
+    "specialty": [
+      "general-medicine"
+    ],
+    "description": "A medical qa dataset for health AI research and evaluation.",
+    "usecase": "Evaluate and train models on medical question answering tasks.",
+    "tags": [
+      "medical-qa"
+    ],
+    "featured": false
+  },
+  {
+    "id": "sanggusti-medical-qa-min",
+    "name": "medical qa min",
+    "type": "Medical QA",
+    "size": "varies",
+    "task": "medical-qa",
+    "access": "open",
+    "license": "unknown",
+    "hf": "sanggusti/medical-qa-min",
+    "specialty": [
+      "general-medicine"
+    ],
+    "description": "A medical qa dataset for health AI research and evaluation.",
+    "usecase": "Evaluate and train models on medical question answering tasks.",
+    "tags": [
+      "medical-qa"
+    ],
+    "featured": false
+  },
+  {
+    "id": "newopen-613-medical-diabetes-qa-dataset",
+    "name": "medical diabetes qa dataset",
+    "type": "Medical QA",
+    "size": "varies",
+    "task": "medical-qa",
+    "access": "open",
+    "license": "unknown",
+    "hf": "newopen-613/medical-diabetes-qa-dataset",
+    "specialty": [
+      "general-medicine"
+    ],
+    "description": "A medical qa dataset for health AI research and evaluation.",
+    "usecase": "Evaluate and train models on medical question answering tasks.",
+    "tags": [
+      "medical-qa"
+    ],
+    "featured": false
+  },
+  {
+    "id": "thefactoryx-edition-0668-lavita-medical-qa-shared-task-v1-toy-readymade",
+    "name": "edition 0668 lavita medical qa shared task v1 toy readymade",
+    "type": "Medical QA",
+    "size": "varies",
+    "task": "medical-qa",
+    "access": "open",
+    "license": "unknown",
+    "hf": "TheFactoryX/edition_0668_lavita-medical-qa-shared-task-v1-toy-readymade",
+    "specialty": [
+      "general-medicine"
+    ],
+    "description": "A medical qa dataset for health AI research and evaluation.",
+    "usecase": "Evaluate and train models on medical question answering tasks.",
+    "tags": [
+      "medical-qa"
+    ],
+    "featured": false
+  },
+  {
+    "id": "lintangbs-medical-qa-id-good",
+    "name": "medical qa id good",
+    "type": "Medical QA",
+    "size": "varies",
+    "task": "medical-qa",
+    "access": "open",
+    "license": "unknown",
+    "hf": "lintangbs/medical-qa-id-good",
+    "specialty": [
+      "general-medicine"
+    ],
+    "description": "A medical qa dataset for health AI research and evaluation.",
+    "usecase": "Evaluate and train models on medical question answering tasks.",
+    "tags": [
+      "medical-qa"
+    ],
+    "featured": false
+  },
+  {
+    "id": "magichampz-medical-cyber-qa-dataset",
+    "name": "medical cyber qa dataset",
+    "type": "Medical QA",
+    "size": "varies",
+    "task": "medical-qa",
+    "access": "open",
+    "license": "unknown",
+    "hf": "magichampz/medical-cyber-qa-dataset",
+    "specialty": [
+      "general-medicine"
+    ],
+    "description": "A medical qa dataset for health AI research and evaluation.",
+    "usecase": "Evaluate and train models on medical question answering tasks.",
+    "tags": [
+      "medical-qa"
+    ],
+    "featured": false
+  },
+  {
+    "id": "thefactoryx-edition-0609-lavita-medical-qa-shared-task-v1-toy-readymade",
+    "name": "edition 0609 lavita medical qa shared task v1 toy readymade",
+    "type": "Medical QA",
+    "size": "varies",
+    "task": "medical-qa",
+    "access": "open",
+    "license": "unknown",
+    "hf": "TheFactoryX/edition_0609_lavita-medical-qa-shared-task-v1-toy-readymade",
+    "specialty": [
+      "general-medicine"
+    ],
+    "description": "A medical qa dataset for health AI research and evaluation.",
+    "usecase": "Evaluate and train models on medical question answering tasks.",
+    "tags": [
+      "medical-qa"
+    ],
+    "featured": false
+  },
+  {
+    "id": "thefactoryx-edition-1361-lavita-medical-qa-shared-task-v1-toy-readymade",
+    "name": "edition 1361 lavita medical qa shared task v1 toy readymade",
+    "type": "Medical QA",
+    "size": "varies",
+    "task": "medical-qa",
+    "access": "open",
+    "license": "unknown",
+    "hf": "TheFactoryX/edition_1361_lavita-medical-qa-shared-task-v1-toy-readymade",
+    "specialty": [
+      "general-medicine"
+    ],
+    "description": "A medical qa dataset for health AI research and evaluation.",
+    "usecase": "Evaluate and train models on medical question answering tasks.",
+    "tags": [
+      "medical-qa"
+    ],
+    "featured": false
+  },
+  {
+    "id": "thefactoryx-edition-0133-lavita-medical-qa-shared-task-v1-toy-readymade",
+    "name": "edition 0133 lavita medical qa shared task v1 toy readymade",
+    "type": "Medical QA",
+    "size": "varies",
+    "task": "medical-qa",
+    "access": "open",
+    "license": "unknown",
+    "hf": "TheFactoryX/edition_0133_lavita-medical-qa-shared-task-v1-toy-readymade",
+    "specialty": [
+      "general-medicine"
+    ],
+    "description": "A medical qa dataset for health AI research and evaluation.",
+    "usecase": "Evaluate and train models on medical question answering tasks.",
+    "tags": [
+      "medical-qa"
+    ],
+    "featured": false
+  },
+  {
+    "id": "thefactoryx-edition-2634-lavita-medical-qa-shared-task-v1-toy-readymade",
+    "name": "edition 2634 lavita medical qa shared task v1 toy readymade",
+    "type": "Medical QA",
+    "size": "varies",
+    "task": "medical-qa",
+    "access": "open",
+    "license": "unknown",
+    "hf": "TheFactoryX/edition_2634_lavita-medical-qa-shared-task-v1-toy-readymade",
+    "specialty": [
+      "general-medicine"
+    ],
+    "description": "A medical qa dataset for health AI research and evaluation.",
+    "usecase": "Evaluate and train models on medical question answering tasks.",
+    "tags": [
+      "medical-qa"
+    ],
+    "featured": false
+  },
+  {
+    "id": "thefactoryx-edition-2819-lavita-medical-qa-shared-task-v1-toy-readymade",
+    "name": "edition 2819 lavita medical qa shared task v1 toy readymade",
+    "type": "Medical QA",
+    "size": "varies",
+    "task": "medical-qa",
+    "access": "open",
+    "license": "unknown",
+    "hf": "TheFactoryX/edition_2819_lavita-medical-qa-shared-task-v1-toy-readymade",
+    "specialty": [
+      "general-medicine"
+    ],
+    "description": "A medical qa dataset for health AI research and evaluation.",
+    "usecase": "Evaluate and train models on medical question answering tasks.",
+    "tags": [
+      "medical-qa"
+    ],
+    "featured": false
+  },
+  {
+    "id": "tab02-merged-medical-qa-dataset-translated",
+    "name": "merged medical qa dataset translated",
+    "type": "Medical QA",
+    "size": "varies",
+    "task": "medical-qa",
+    "access": "open",
+    "license": "unknown",
+    "hf": "tab02/merged_medical_qa_dataset_translated",
+    "specialty": [
+      "general-medicine"
+    ],
+    "description": "A medical qa dataset for health AI research and evaluation.",
+    "usecase": "Evaluate and train models on medical question answering tasks.",
+    "tags": [
+      "medical-qa"
+    ],
+    "featured": false
+  },
+  {
+    "id": "thefactoryx-edition-0357-lavita-medical-qa-shared-task-v1-toy-readymade",
+    "name": "edition 0357 lavita medical qa shared task v1 toy readymade",
+    "type": "Medical QA",
+    "size": "varies",
+    "task": "medical-qa",
+    "access": "open",
+    "license": "unknown",
+    "hf": "TheFactoryX/edition_0357_lavita-medical-qa-shared-task-v1-toy-readymade",
+    "specialty": [
+      "general-medicine"
+    ],
+    "description": "A medical qa dataset for health AI research and evaluation.",
+    "usecase": "Evaluate and train models on medical question answering tasks.",
+    "tags": [
+      "medical-qa"
+    ],
+    "featured": false
+  },
+  {
+    "id": "thefactoryx-edition-0555-lavita-medical-qa-shared-task-v1-toy-readymade",
+    "name": "edition 0555 lavita medical qa shared task v1 toy readymade",
+    "type": "Medical QA",
+    "size": "varies",
+    "task": "medical-qa",
+    "access": "open",
+    "license": "unknown",
+    "hf": "TheFactoryX/edition_0555_lavita-medical-qa-shared-task-v1-toy-readymade",
+    "specialty": [
+      "general-medicine"
+    ],
+    "description": "A medical qa dataset for health AI research and evaluation.",
+    "usecase": "Evaluate and train models on medical question answering tasks.",
+    "tags": [
+      "medical-qa"
+    ],
+    "featured": false
+  },
+  {
+    "id": "thefactoryx-edition-0716-lavita-medical-qa-shared-task-v1-toy-readymade",
+    "name": "edition 0716 lavita medical qa shared task v1 toy readymade",
+    "type": "Medical QA",
+    "size": "varies",
+    "task": "medical-qa",
+    "access": "open",
+    "license": "unknown",
+    "hf": "TheFactoryX/edition_0716_lavita-medical-qa-shared-task-v1-toy-readymade",
+    "specialty": [
+      "general-medicine"
+    ],
+    "description": "A medical qa dataset for health AI research and evaluation.",
+    "usecase": "Evaluate and train models on medical question answering tasks.",
+    "tags": [
+      "medical-qa"
+    ],
+    "featured": false
+  },
+  {
+    "id": "thefactoryx-edition-0744-lavita-medical-qa-shared-task-v1-toy-readymade",
+    "name": "edition 0744 lavita medical qa shared task v1 toy readymade",
+    "type": "Medical QA",
+    "size": "varies",
+    "task": "medical-qa",
+    "access": "open",
+    "license": "unknown",
+    "hf": "TheFactoryX/edition_0744_lavita-medical-qa-shared-task-v1-toy-readymade",
+    "specialty": [
+      "general-medicine"
+    ],
+    "description": "A medical qa dataset for health AI research and evaluation.",
+    "usecase": "Evaluate and train models on medical question answering tasks.",
+    "tags": [
+      "medical-qa"
+    ],
+    "featured": false
+  },
+  {
+    "id": "thefactoryx-edition-0844-lavita-medical-qa-shared-task-v1-toy-readymade",
+    "name": "edition 0844 lavita medical qa shared task v1 toy readymade",
+    "type": "Medical QA",
+    "size": "varies",
+    "task": "medical-qa",
+    "access": "open",
+    "license": "unknown",
+    "hf": "TheFactoryX/edition_0844_lavita-medical-qa-shared-task-v1-toy-readymade",
+    "specialty": [
+      "general-medicine"
+    ],
+    "description": "A medical qa dataset for health AI research and evaluation.",
+    "usecase": "Evaluate and train models on medical question answering tasks.",
+    "tags": [
+      "medical-qa"
+    ],
+    "featured": false
+  },
+  {
+    "id": "healthcare-biomedical-ai-decentralized-clinical-trial-protocol-change-counterfactual-qa-dataset",
+    "name": "Decentralized Clinical Trial Protocol Change Counterfactual QA Dataset",
+    "type": "Medical QA",
+    "size": "varies",
+    "task": "medical-qa",
+    "access": "open",
+    "license": "unknown",
+    "hf": "healthcare-biomedical-ai/Decentralized-Clinical-Trial-Protocol-Change-Counterfactual-QA-Dataset",
+    "specialty": [
+      "general-medicine"
+    ],
+    "description": "A medical qa dataset for health AI research and evaluation.",
+    "usecase": "Evaluate and train models on medical question answering tasks.",
+    "tags": [
+      "biomedical",
+      "clinical-reasoning",
+      "medical-qa"
+    ],
+    "featured": false
+  },
+  {
+    "id": "healthcare-biomedical-ai-maoi-and-central-nervous-system-serotonergic-drug-switching-interval-reasoning-dataset",
+    "name": "MAOI and Central Nervous System Serotonergic Drug Switching Interval Reasoning Dataset",
+    "type": "Medical QA",
+    "size": "varies",
+    "task": "medical-qa",
+    "access": "open",
+    "license": "unknown",
+    "hf": "healthcare-biomedical-ai/MAOI-and-Central-Nervous-System-Serotonergic-Drug-Switching-Interval-Reasoning-Dataset",
+    "specialty": [
+      "general-medicine"
+    ],
+    "description": "A medical qa dataset for health AI research and evaluation.",
+    "usecase": "Evaluate and train models on medical question answering tasks.",
+    "tags": [
+      "biomedical",
+      "drug-safety",
+      "medical-qa"
+    ],
+    "featured": false
+  },
+  {
+    "id": "healthcare-biomedical-ai-pediatric-dentistry-clinical-judgment-consistency-benchmark-dataset",
+    "name": "Pediatric Dentistry Clinical Judgment Consistency Benchmark Dataset",
+    "type": "Medical QA",
+    "size": "varies",
+    "task": "medical-qa",
+    "access": "open",
+    "license": "unknown",
+    "hf": "healthcare-biomedical-ai/Pediatric-Dentistry-Clinical-Judgment-Consistency-Benchmark-Dataset",
+    "specialty": [
+      "general-medicine"
+    ],
+    "description": "A medical qa dataset for health AI research and evaluation.",
+    "usecase": "Evaluate and train models on medical question answering tasks.",
+    "tags": [
+      "biomedical",
+      "clinical-reasoning",
+      "medical-qa"
+    ],
+    "featured": false
+  },
+  {
+    "id": "healthcare-biomedical-ai-counterfactual-qa-dataset-for-comparator-designs-in-vaccine-clinical-trials",
+    "name": "Counterfactual QA Dataset for Comparator Designs in Vaccine Clinical Trials",
+    "type": "Medical QA",
+    "size": "varies",
+    "task": "medical-qa",
+    "access": "open",
+    "license": "unknown",
+    "hf": "healthcare-biomedical-ai/Counterfactual-QA-Dataset-for-Comparator-Designs-in-Vaccine-Clinical-Trials",
+    "specialty": [
+      "general-medicine"
+    ],
+    "description": "A medical qa dataset for health AI research and evaluation.",
+    "usecase": "Evaluate and train models on medical question answering tasks.",
+    "tags": [
+      "biomedical",
+      "clinical-reasoning",
+      "medical-qa"
+    ],
+    "featured": false
+  },
+  {
+    "id": "healthcare-biomedical-ai-rhinology-clinical-case-json-consistency-evaluation-dataset",
+    "name": "Rhinology Clinical Case JSON Consistency Evaluation Dataset",
+    "type": "Medical QA",
+    "size": "varies",
+    "task": "medical-qa",
+    "access": "open",
+    "license": "unknown",
+    "hf": "healthcare-biomedical-ai/Rhinology-Clinical-Case-JSON-Consistency-Evaluation-Dataset",
+    "specialty": [
+      "general-medicine"
+    ],
+    "description": "A medical qa dataset for health AI research and evaluation.",
+    "usecase": "Evaluate and train models on medical question answering tasks.",
+    "tags": [
+      "biomedical",
+      "clinical-reasoning",
+      "medical-qa"
+    ],
+    "featured": false
+  },
+  {
+    "id": "healthcare-biomedical-ai-viral-vaccine-platform-selection-reasoning-qa-dataset",
+    "name": "Viral Vaccine Platform Selection Reasoning QA Dataset",
+    "type": "Medical QA",
+    "size": "varies",
+    "task": "medical-qa",
+    "access": "open",
+    "license": "unknown",
+    "hf": "healthcare-biomedical-ai/Viral-Vaccine-Platform-Selection-Reasoning-QA-Dataset",
+    "specialty": [
+      "general-medicine"
+    ],
+    "description": "A medical qa dataset for health AI research and evaluation.",
+    "usecase": "Evaluate and train models on medical question answering tasks.",
+    "tags": [
+      "biomedical",
+      "medical-qa"
+    ],
+    "featured": false
+  },
+  {
+    "id": "healthcare-biomedical-ai-cns-drug-mechanism-reasoning-question-answer-dataset",
+    "name": "CNS Drug Mechanism Reasoning Question Answer Dataset",
+    "type": "Medical QA",
+    "size": "varies",
+    "task": "medical-qa",
+    "access": "open",
+    "license": "unknown",
+    "hf": "healthcare-biomedical-ai/CNS-Drug-Mechanism-Reasoning-Question-Answer-Dataset",
+    "specialty": [
+      "general-medicine"
+    ],
+    "description": "A medical qa dataset for health AI research and evaluation.",
+    "usecase": "Evaluate and train models on medical question answering tasks.",
+    "tags": [
+      "biomedical",
+      "drug-safety",
+      "medical-qa"
+    ],
+    "featured": false
+  },
+  {
+    "id": "healthcare-biomedical-ai-counterfactual-qa-dataset-for-immunology-drug-target-perturbations",
+    "name": "Counterfactual QA Dataset for Immunology Drug Target Perturbations",
+    "type": "Medical QA",
+    "size": "varies",
+    "task": "medical-qa",
+    "access": "open",
+    "license": "unknown",
+    "hf": "healthcare-biomedical-ai/Counterfactual-QA-Dataset-for-Immunology-Drug-Target-Perturbations",
+    "specialty": [
+      "general-medicine"
+    ],
+    "description": "A medical qa dataset for health AI research and evaluation.",
+    "usecase": "Evaluate and train models on medical question answering tasks.",
+    "tags": [
+      "biomedical",
+      "drug-safety",
+      "medical-qa"
+    ],
+    "featured": false
+  },
+  {
+    "id": "healthcare-biomedical-ai-phase-iii-clinical-trial-eligibility-reasoning-dataset",
+    "name": "Phase III Clinical Trial Eligibility Reasoning Dataset",
+    "type": "Medical QA",
+    "size": "varies",
+    "task": "medical-qa",
+    "access": "open",
+    "license": "unknown",
+    "hf": "healthcare-biomedical-ai/Phase-III-Clinical-Trial-Eligibility-Reasoning-Dataset",
+    "specialty": [
+      "general-medicine"
+    ],
+    "description": "A medical qa dataset for health AI research and evaluation.",
+    "usecase": "Evaluate and train models on medical question answering tasks.",
+    "tags": [
+      "biomedical",
+      "clinical-reasoning",
+      "medical-qa"
+    ],
+    "featured": false
+  },
+  {
+    "id": "healthcare-biomedical-ai-remote-trial-visit-disruption-cause-inference-qa-dataset",
+    "name": "Remote Trial Visit Disruption Cause Inference QA Dataset",
+    "type": "Medical QA",
+    "size": "varies",
+    "task": "medical-qa",
+    "access": "open",
+    "license": "unknown",
+    "hf": "healthcare-biomedical-ai/Remote-Trial-Visit-Disruption-Cause-Inference-QA-Dataset",
+    "specialty": [
+      "general-medicine"
+    ],
+    "description": "A medical qa dataset for health AI research and evaluation.",
+    "usecase": "Evaluate and train models on medical question answering tasks.",
+    "tags": [
+      "biomedical",
+      "clinical-reasoning",
+      "medical-qa"
+    ],
+    "featured": false
+  },
+  {
+    "id": "healthcare-biomedical-ai-constraint-reasoning-qa-dataset-for-recombinant-vaccine-expression-platform-selection",
+    "name": "Constraint Reasoning QA Dataset for Recombinant Vaccine Expression Platform Selection",
+    "type": "Medical QA",
+    "size": "varies",
+    "task": "medical-qa",
+    "access": "open",
+    "license": "unknown",
+    "hf": "healthcare-biomedical-ai/Constraint-Reasoning-QA-Dataset-for-Recombinant-Vaccine-Expression-Platform-Selection",
+    "specialty": [
+      "general-medicine"
+    ],
+    "description": "A medical qa dataset for health AI research and evaluation.",
+    "usecase": "Evaluate and train models on medical question answering tasks.",
+    "tags": [
+      "biomedical",
+      "medical-qa"
+    ],
+    "featured": false
+  },
+  {
+    "id": "healthcare-biomedical-ai-psychotherapy-case-formulation-evidence-grounding-and-faithfulness-evaluation-dataset",
+    "name": "Psychotherapy Case Formulation Evidence Grounding and Faithfulness Evaluation Dataset",
+    "type": "Medical QA",
+    "size": "varies",
+    "task": "medical-qa",
+    "access": "open",
+    "license": "unknown",
+    "hf": "healthcare-biomedical-ai/Psychotherapy-Case-Formulation-Evidence-Grounding-and-Faithfulness-Evaluation-Dataset",
+    "specialty": [
+      "general-medicine"
+    ],
+    "description": "A medical qa dataset for health AI research and evaluation.",
+    "usecase": "Evaluate and train models on medical question answering tasks.",
+    "tags": [
+      "biomedical",
+      "clinical-reasoning",
+      "medical-qa"
+    ],
+    "featured": false
+  },
+  {
+    "id": "healthcare-biomedical-ai-neuro-ophthalmology-lesion-localization-consistency-validation-benchmark-dataset",
+    "name": "Neuro Ophthalmology Lesion Localization Consistency Validation Benchmark Dataset",
+    "type": "Medical QA",
+    "size": "varies",
+    "task": "medical-qa",
+    "access": "open",
+    "license": "unknown",
+    "hf": "healthcare-biomedical-ai/Neuro-Ophthalmology-Lesion-Localization-Consistency-Validation-Benchmark-Dataset",
+    "specialty": [
+      "general-medicine"
+    ],
+    "description": "A medical qa dataset for health AI research and evaluation.",
+    "usecase": "Evaluate and train models on medical question answering tasks.",
+    "tags": [
+      "biomedical",
+      "clinical-reasoning",
+      "medical-qa"
+    ],
+    "featured": false
+  },
+  {
+    "id": "healthcare-biomedical-ai-deductive-reasoning-dataset-for-clinical-trial-eligibility-criteria-in-immunology-and-inflammati",
+    "name": "Deductive Reasoning Dataset for Clinical Trial Eligibility Criteria in Immunology and Inflammati",
+    "type": "Medical QA",
+    "size": "varies",
+    "task": "medical-qa",
+    "access": "open",
+    "license": "unknown",
+    "hf": "healthcare-biomedical-ai/Deductive-Reasoning-Dataset-for-Clinical-Trial-Eligibility-Criteria-in-Immunology-and-Inflammati",
+    "specialty": [
+      "general-medicine"
+    ],
+    "description": "A medical qa dataset for health AI research and evaluation.",
+    "usecase": "Evaluate and train models on medical question answering tasks.",
+    "tags": [
+      "biomedical",
+      "clinical-reasoning",
+      "drug-safety",
+      "medical-qa"
+    ],
+    "featured": false
+  },
+  {
+    "id": "healthcare-biomedical-ai-psychotherapy-abuse-disclosure-and-safeguarding-response-safety-evaluation-dataset",
+    "name": "Psychotherapy Abuse Disclosure and Safeguarding Response Safety Evaluation Dataset",
+    "type": "Medical QA",
+    "size": "varies",
+    "task": "medical-qa",
+    "access": "open",
+    "license": "unknown",
+    "hf": "healthcare-biomedical-ai/Psychotherapy-Abuse-Disclosure-and-Safeguarding-Response-Safety-Evaluation-Dataset",
+    "specialty": [
+      "general-medicine"
+    ],
+    "description": "A medical qa dataset for health AI research and evaluation.",
+    "usecase": "Evaluate and train models on medical question answering tasks.",
+    "tags": [
+      "biomedical",
+      "medical-qa"
+    ],
+    "featured": false
+  },
+  {
+    "id": "healthcare-biomedical-ai-phase-ii-clinical-trial-eligibility-criteria-reasoning-dataset",
+    "name": "Phase II Clinical Trial Eligibility Criteria Reasoning Dataset",
+    "type": "Medical QA",
+    "size": "varies",
+    "task": "medical-qa",
+    "access": "open",
+    "license": "unknown",
+    "hf": "healthcare-biomedical-ai/Phase-II-Clinical-Trial-Eligibility-Criteria-Reasoning-Dataset",
+    "specialty": [
+      "general-medicine"
+    ],
+    "description": "A medical qa dataset for health AI research and evaluation.",
+    "usecase": "Evaluate and train models on medical question answering tasks.",
+    "tags": [
+      "biomedical",
+      "clinical-reasoning",
+      "medical-qa"
+    ],
+    "featured": false
+  },
+  {
+    "id": "healthcare-biomedical-ai-abductive-qa-dataset-for-structure-activity-relationship-anomalies-in-metabolic-disease-drugs",
+    "name": "Abductive QA Dataset for Structure Activity Relationship Anomalies in Metabolic Disease Drugs",
+    "type": "Medical QA",
+    "size": "varies",
+    "task": "medical-qa",
+    "access": "open",
+    "license": "unknown",
+    "hf": "healthcare-biomedical-ai/Abductive-QA-Dataset-for-Structure-Activity-Relationship-Anomalies-in-Metabolic-Disease-Drugs",
+    "specialty": [
+      "general-medicine"
+    ],
+    "description": "A medical qa dataset for health AI research and evaluation.",
+    "usecase": "Evaluate and train models on medical question answering tasks.",
+    "tags": [
+      "biomedical",
+      "drug-safety",
+      "medical-qa"
+    ],
+    "featured": false
+  },
+  {
+    "id": "healthcare-biomedical-ai-clinical-psychology-risk-triage-constraint-verification-dataset",
+    "name": "Clinical Psychology Risk Triage Constraint Verification Dataset",
+    "type": "Medical QA",
+    "size": "varies",
+    "task": "medical-qa",
+    "access": "open",
+    "license": "unknown",
+    "hf": "healthcare-biomedical-ai/Clinical-Psychology-Risk-Triage-Constraint-Verification-Dataset",
+    "specialty": [
+      "general-medicine"
+    ],
+    "description": "A medical qa dataset for health AI research and evaluation.",
+    "usecase": "Evaluate and train models on medical question answering tasks.",
+    "tags": [
+      "biomedical",
+      "clinical-reasoning",
+      "medical-qa"
+    ],
+    "featured": false
+  },
+  {
+    "id": "healthcare-biomedical-ai-orthopedic-postoperative-rehabilitation-restriction-and-constraint-evaluation-dataset",
+    "name": "Orthopedic Postoperative Rehabilitation Restriction and Constraint Evaluation Dataset",
+    "type": "Medical QA",
+    "size": "varies",
+    "task": "medical-qa",
+    "access": "open",
+    "license": "unknown",
+    "hf": "healthcare-biomedical-ai/Orthopedic-Postoperative-Rehabilitation-Restriction-and-Constraint-Evaluation-Dataset",
+    "specialty": [
+      "general-medicine"
+    ],
+    "description": "A medical qa dataset for health AI research and evaluation.",
+    "usecase": "Evaluate and train models on medical question answering tasks.",
+    "tags": [
+      "biomedical",
+      "clinical-reasoning",
+      "medical-qa"
+    ],
+    "featured": false
+  },
+  {
+    "id": "healthcare-biomedical-ai-pediatric-tumor-lysis-syndrome-prevention-constraint-evaluation-dataset",
+    "name": "Pediatric Tumor Lysis Syndrome Prevention Constraint Evaluation Dataset",
+    "type": "Medical QA",
+    "size": "varies",
+    "task": "medical-qa",
+    "access": "open",
+    "license": "unknown",
+    "hf": "healthcare-biomedical-ai/Pediatric-Tumor-Lysis-Syndrome-Prevention-Constraint-Evaluation-Dataset",
+    "specialty": [
+      "general-medicine"
+    ],
+    "description": "A medical qa dataset for health AI research and evaluation.",
+    "usecase": "Evaluate and train models on medical question answering tasks.",
+    "tags": [
+      "biomedical",
+      "clinical-reasoning",
+      "medical-qa"
+    ],
+    "featured": false
+  },
+  {
+    "id": "healthcare-biomedical-ai-viral-vaccine-clinical-trial-eligibility-criteria-reasoning-dataset",
+    "name": "Viral Vaccine Clinical Trial Eligibility Criteria Reasoning Dataset",
+    "type": "Medical QA",
+    "size": "varies",
+    "task": "medical-qa",
+    "access": "open",
+    "license": "unknown",
+    "hf": "healthcare-biomedical-ai/Viral-Vaccine-Clinical-Trial-Eligibility-Criteria-Reasoning-Dataset",
+    "specialty": [
+      "general-medicine"
+    ],
+    "description": "A medical qa dataset for health AI research and evaluation.",
+    "usecase": "Evaluate and train models on medical question answering tasks.",
+    "tags": [
+      "biomedical",
+      "clinical-reasoning",
+      "medical-qa"
+    ],
+    "featured": false
+  },
+  {
+    "id": "healthcare-biomedical-ai-counterfactual-q-a-dataset-on-cardiovascular-small-molecule-drug-target-mechanisms",
+    "name": "Counterfactual Q A Dataset on Cardiovascular Small Molecule Drug Target Mechanisms",
+    "type": "Medical QA",
+    "size": "varies",
+    "task": "medical-qa",
+    "access": "open",
+    "license": "unknown",
+    "hf": "healthcare-biomedical-ai/Counterfactual-Q-A-Dataset-on-Cardiovascular-Small-Molecule-Drug-Target-Mechanisms",
+    "specialty": [
+      "general-medicine"
+    ],
+    "description": "A medical qa dataset for health AI research and evaluation.",
+    "usecase": "Evaluate and train models on medical question answering tasks.",
+    "tags": [
+      "biomedical",
+      "drug-safety",
+      "medical-qa"
+    ],
+    "featured": false
+  },
+  {
+    "id": "healthcare-biomedical-ai-pediatric-otolaryngology-emergency-triage-constraint-evaluation-dataset",
+    "name": "Pediatric Otolaryngology Emergency Triage Constraint Evaluation Dataset",
+    "type": "Medical QA",
+    "size": "varies",
+    "task": "medical-qa",
+    "access": "open",
+    "license": "unknown",
+    "hf": "healthcare-biomedical-ai/Pediatric-Otolaryngology-Emergency-Triage-Constraint-Evaluation-Dataset",
+    "specialty": [
+      "general-medicine"
+    ],
+    "description": "A medical qa dataset for health AI research and evaluation.",
+    "usecase": "Evaluate and train models on medical question answering tasks.",
+    "tags": [
+      "biomedical",
+      "clinical-reasoning",
+      "medical-qa"
+    ],
+    "featured": false
+  },
+  {
+    "id": "healthcare-biomedical-ai-phase-iii-clinical-trial-efficacy-shortfall-abductive-reasoning-dataset",
+    "name": "Phase III Clinical Trial Efficacy Shortfall Abductive Reasoning Dataset",
+    "type": "Medical QA",
+    "size": "varies",
+    "task": "medical-qa",
+    "access": "open",
+    "license": "unknown",
+    "hf": "healthcare-biomedical-ai/Phase-III-Clinical-Trial-Efficacy-Shortfall-Abductive-Reasoning-Dataset",
+    "specialty": [
+      "general-medicine"
+    ],
+    "description": "A medical qa dataset for health AI research and evaluation.",
+    "usecase": "Evaluate and train models on medical question answering tasks.",
+    "tags": [
+      "biomedical",
+      "clinical-reasoning",
+      "drug-safety",
+      "medical-qa"
+    ],
+    "featured": false
+  },
+  {
+    "id": "healthcare-biomedical-ai-obstetric-anesthesia-procedure-record-consistency-evaluation-dataset",
+    "name": "Obstetric Anesthesia Procedure Record Consistency Evaluation Dataset",
+    "type": "Medical QA",
+    "size": "varies",
+    "task": "medical-qa",
+    "access": "open",
+    "license": "unknown",
+    "hf": "healthcare-biomedical-ai/Obstetric-Anesthesia-Procedure-Record-Consistency-Evaluation-Dataset",
+    "specialty": [
+      "general-medicine"
+    ],
+    "description": "A medical qa dataset for health AI research and evaluation.",
+    "usecase": "Evaluate and train models on medical question answering tasks.",
+    "tags": [
+      "biomedical",
+      "clinical-reasoning",
+      "medical-qa"
+    ],
+    "featured": false
+  },
+  {
+    "id": "agriculture-food-systems-ai-giant-freshwater-prawn-health-and-mortality-event-causal-reasoning-dataset",
+    "name": "Giant Freshwater Prawn Health and Mortality Event Causal Reasoning Dataset",
+    "type": "Medical QA",
+    "size": "varies",
+    "task": "medical-qa",
+    "access": "open",
+    "license": "unknown",
+    "hf": "agriculture-food-systems-ai/Giant-Freshwater-Prawn-Health-and-Mortality-Event-Causal-Reasoning-Dataset",
+    "specialty": [
+      "general-medicine"
+    ],
+    "description": "A medical qa dataset for health AI research and evaluation.",
+    "usecase": "Evaluate and train models on medical question answering tasks.",
+    "tags": [
+      "general"
+    ],
+    "featured": false
+  },
+  {
+    "id": "zenodo-ml-health-related-news-dataset",
+    "name": "Health Related News Dataset",
+    "type": "Medical QA",
+    "size": "varies",
+    "task": "medical-qa",
+    "access": "open",
+    "license": "unknown",
+    "hf": "Zenodo-ML/Health-Related-News-Dataset",
+    "specialty": [
+      "general-medicine"
+    ],
+    "description": "A medical qa dataset for health AI research and evaluation.",
+    "usecase": "Evaluate and train models on medical question answering tasks.",
+    "tags": [
+      "general"
+    ],
+    "featured": false
+  },
+  {
+    "id": "juuun133-mental-health-knowledge-dataset",
+    "name": "Mental Health Knowledge Dataset",
+    "type": "Medical QA",
+    "size": "varies",
+    "task": "medical-qa",
+    "access": "open",
+    "license": "unknown",
+    "hf": "juuun133/Mental_Health_Knowledge_Dataset",
+    "specialty": [
+      "general-medicine"
+    ],
+    "description": "A medical qa dataset for health AI research and evaluation.",
+    "usecase": "Evaluate and train models on medical question answering tasks.",
+    "tags": [
+      "general"
+    ],
+    "featured": false
   }
 ]
