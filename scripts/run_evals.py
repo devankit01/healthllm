@@ -42,10 +42,40 @@ RESULTS_DIR = ROOT / "data" / "results"
 RESULTS_DIR.mkdir(exist_ok=True)
 
 OLLAMA_URL = os.environ.get("OLLAMA_URL", "http://localhost:11434")
+OPENAI_API_BASE = os.environ.get("OPENAI_API_BASE", "http://localhost:8000/v1")  # Colibri default
+OPENAI_API_KEY  = os.environ.get("OPENAI_API_KEY", "colibri")
 SEED = 42
 TEMPERATURE = 0
 WORKERS = 1  # set via --workers flag
 BACKEND = "ollama"  # set via --backend flag
+
+# ── OpenAI-compatible backend (Colibri, Together.ai, Groq, OpenAI, etc.) ──────
+
+def ask_openai(model: str, prompt: str, max_tokens: int = 1024) -> str:
+    """Call any OpenAI-compatible API endpoint."""
+    payload = json.dumps({
+        "model": model,
+        "messages": [{"role": "user", "content": prompt}],
+        "max_tokens": max_tokens,
+        "temperature": TEMPERATURE,
+        "seed": SEED,
+    }).encode()
+    req = urllib.request.Request(
+        f"{OPENAI_API_BASE}/chat/completions",
+        data=payload,
+        headers={
+            "Content-Type": "application/json",
+            "Authorization": f"Bearer {OPENAI_API_KEY}",
+        },
+        method="POST",
+    )
+    try:
+        with urllib.request.urlopen(req, timeout=600) as resp:
+            data = json.loads(resp.read())
+            return data["choices"][0]["message"]["content"].strip()
+    except Exception as e:
+        return f"[ERROR: {e}]"
+
 
 # ── MLX backend (lazy-loaded) ──────────────────────────────────────────────────
 
@@ -81,6 +111,8 @@ def ask_mlx(model_id: str, prompt: str) -> str:
 def ask(model: str, prompt: str, timeout: int = 600, max_tokens: int = 1024, allow_failure: bool = False) -> str:
     if BACKEND == "mlx":
         return ask_mlx(model, prompt)
+    if BACKEND == "openai":
+        return ask_openai(model, prompt, max_tokens=max_tokens)
     payload = json.dumps({
         "model": model,
         "prompt": prompt,
@@ -861,7 +893,9 @@ def main():
     ap.add_argument("--tier2",       action="store_true", help="Run all three Tier 2 evals")
     ap.add_argument("--tier2-only",  action="store_true", help="Skip Tier 1, load saved results and run Tier 2 only")
     ap.add_argument("--workers", type=int, default=4, help="Parallel inference workers (default 4)")
-    ap.add_argument("--backend", choices=["ollama", "mlx"], default="ollama", help="Inference backend: ollama (default) or mlx (Apple Silicon)")
+    ap.add_argument("--backend", choices=["ollama", "mlx", "openai"], default="ollama", help="Inference backend: ollama (default), mlx (Apple Silicon), or openai (any OpenAI-compatible API — Colibri, Together.ai, Groq, OpenAI, etc.)")
+    ap.add_argument("--api-base", default=None, help="Base URL for OpenAI-compatible API (default: http://localhost:8000/v1 for Colibri)")
+    ap.add_argument("--api-key",  default=None, help="API key for OpenAI-compatible backend (default: $OPENAI_API_KEY or 'colibri')")
     ap.add_argument("--strip-thinking", action="store_true", help="Strip <think>…</think> blocks before parsing (use for DeepSeek-R1 and other chain-of-thought models)")
     ap.add_argument("--push", action="store_true", help="Upload results to Supabase")
     ap.add_argument("--push-only", action="store_true", help="Push saved results JSON to Supabase without re-running evals")
@@ -870,9 +904,13 @@ def main():
     ap.add_argument("--hardware", default="", help="e.g. 'MacBook Pro M3 32GB'")
     args = ap.parse_args()
 
-    global WORKERS, BACKEND, STRIP_THINKING
+    global WORKERS, BACKEND, STRIP_THINKING, OPENAI_API_BASE, OPENAI_API_KEY
     WORKERS = args.workers
     BACKEND = args.backend
+    if args.api_base:
+        OPENAI_API_BASE = args.api_base
+    if args.api_key:
+        OPENAI_API_KEY = args.api_key
     STRIP_THINKING = args.strip_thinking
     if BACKEND == "mlx":
         WORKERS = 1  # MLX is single-process (model loaded in-process)
