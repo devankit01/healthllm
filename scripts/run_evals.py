@@ -1013,6 +1013,12 @@ def main():
             print("Warming up MLX model (loading weights)...")
             ask(model, "Reply with one word: ready")
             print("Ready.\n")
+        elif BACKEND == "openai":
+            ollama_version = ""
+            model_info = {}
+            print("Warming up model...")
+            ask(model, "Reply with one word: ready")
+            print("Ready.\n")
         else:
             check_ollama(model)
             ollama_version = get_ollama_version()
