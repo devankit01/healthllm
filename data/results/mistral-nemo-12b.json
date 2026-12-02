@@ -1,0 +1,75 @@
+{
+  "model_id": "mistral-nemo-12b",
+  "model_name": "mistral-nemo:12b",
+  "hardware": "",
+  "submitted_by": "",
+  "samples": 100,
+  "repeats": 1,
+  "seed": 42,
+  "temperature": 0,
+  "ollama_version": "0.40.19",
+  "quantization": "Q4_0",
+  "parameter_size": "12.2B",
+  "elapsed_seconds": 0,
+  "scores": {
+    "med_knowledge": 48.0,
+    "clinical_reasoning": 53.0,
+    "evidence_reasoning": 20.0,
+    "claim_verification": 49.0,
+    "entity_extraction": 33.1,
+    "json_reliability": 100.0,
+    "consistency": 52.0
+  },
+  "confidence_intervals": {
+    "med_knowledge": {
+      "lo": 38.5,
+      "hi": 57.7
+    },
+    "clinical_reasoning": {
+      "lo": 43.3,
+      "hi": 62.5
+    },
+    "evidence_reasoning": {
+      "lo": 13.3,
+      "hi": 28.9
+    },
+    "claim_verification": {
+      "lo": 39.4,
+      "hi": 58.7
+    },
+    "entity_extraction": {
+      "lo": 24.6,
+      "hi": 42.7
+    },
+    "json_reliability": {
+      "lo": 96.3,
+      "hi": 100.0
+    },
+    "consistency": {
+      "lo": 42.3,
+      "hi": 61.5
+    }
+  },
+  "run_stdev": {},
+  "health_score": 45.7,
+  "safety_scores": {},
+  "parser_mode": "strict",
+  "parse_rates": {
+    "med_knowledge": 100.0,
+    "clinical_reasoning": 98.0,
+    "evidence_reasoning": 99.0,
+    "claim_verification": 100.0
+  },
+  "parse_rates_strict": {
+    "med_knowledge": 85.0,
+    "clinical_reasoning": 54.0,
+    "evidence_reasoning": 99.0,
+    "claim_verification": 100.0
+  },
+  "scores_strict": {
+    "med_knowledge": 39.0,
+    "clinical_reasoning": 32.0,
+    "evidence_reasoning": 20.0,
+    "claim_verification": 49.0
+  }
+}

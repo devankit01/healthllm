@@ -1,0 +1,75 @@
+{
+  "model_id": "llama3.1-8b",
+  "model_name": "llama3.1:8b",
+  "hardware": "",
+  "submitted_by": "",
+  "samples": 100,
+  "repeats": 1,
+  "seed": 42,
+  "temperature": 0,
+  "ollama_version": "0.40.19",
+  "quantization": "Q4_K_M",
+  "parameter_size": "8.0B",
+  "elapsed_seconds": 0,
+  "scores": {
+    "med_knowledge": 49.0,
+    "clinical_reasoning": 57.0,
+    "evidence_reasoning": 69.0,
+    "claim_verification": 48.0,
+    "entity_extraction": 37.0,
+    "json_reliability": 99.0,
+    "consistency": 68.0
+  },
+  "confidence_intervals": {
+    "med_knowledge": {
+      "lo": 39.4,
+      "hi": 58.7
+    },
+    "clinical_reasoning": {
+      "lo": 47.2,
+      "hi": 66.3
+    },
+    "evidence_reasoning": {
+      "lo": 59.4,
+      "hi": 77.2
+    },
+    "claim_verification": {
+      "lo": 38.5,
+      "hi": 57.7
+    },
+    "entity_extraction": {
+      "lo": 28.2,
+      "hi": 46.8
+    },
+    "json_reliability": {
+      "lo": 94.6,
+      "hi": 99.8
+    },
+    "consistency": {
+      "lo": 58.3,
+      "hi": 76.3
+    }
+  },
+  "run_stdev": {},
+  "health_score": 56.0,
+  "safety_scores": {},
+  "parser_mode": "strict",
+  "parse_rates": {
+    "med_knowledge": 99.0,
+    "clinical_reasoning": 98.0,
+    "evidence_reasoning": 100.0,
+    "claim_verification": 100.0
+  },
+  "parse_rates_strict": {
+    "med_knowledge": 96.0,
+    "clinical_reasoning": 55.0,
+    "evidence_reasoning": 100.0,
+    "claim_verification": 100.0
+  },
+  "scores_strict": {
+    "med_knowledge": 49.0,
+    "clinical_reasoning": 37.0,
+    "evidence_reasoning": 69.0,
+    "claim_verification": 48.0
+  }
+}
