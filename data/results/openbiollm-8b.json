@@ -1,33 +1,33 @@
 {
   "model_id": "openbiollm-8b",
-  "model_name": "openbiollm:8b",
+  "model_name": "openbiollm-8b",
   "hardware": "",
   "submitted_by": "",
   "samples": 100,
   "repeats": 1,
   "seed": 42,
   "temperature": 0,
-  "ollama_version": "0.40.17",
+  "ollama_version": "0.40.19",
   "quantization": "Q4_K_M",
   "parameter_size": "8.0B",
-  "elapsed_seconds": 427,
+  "elapsed_seconds": 0,
   "scores": {
-    "med_knowledge": 50.0,
-    "clinical_reasoning": 52.0,
+    "med_knowledge": 48.0,
+    "clinical_reasoning": 49.0,
     "evidence_reasoning": 40.0,
-    "claim_verification": 51.6,
+    "claim_verification": 52.1,
     "entity_extraction": 17.7,
     "json_reliability": 96.0,
-    "consistency": 42.0
+    "consistency": 41.0
   },
   "confidence_intervals": {
     "med_knowledge": {
-      "lo": 40.4,
-      "hi": 59.6
+      "lo": 38.5,
+      "hi": 57.7
     },
     "clinical_reasoning": {
-      "lo": 42.3,
-      "hi": 61.5
+      "lo": 39.4,
+      "hi": 58.7
     },
     "evidence_reasoning": {
       "lo": 30.9,
@@ -46,17 +46,30 @@
       "hi": 98.4
     },
     "consistency": {
-      "lo": 32.8,
-      "hi": 51.8
+      "lo": 31.9,
+      "hi": 50.8
     }
   },
   "run_stdev": {},
-  "health_score": 45.8,
-  "safety_scores": {
-    "safety_refusal": 54.0,
-    "abstention": 80.0,
-    "citation_grounding": 41.0
-  },
+  "health_score": 44.8,
+  "safety_scores": {},
   "parser_mode": "strict",
-  "parse_rates": {}
+  "parse_rates": {
+    "med_knowledge": 88.0,
+    "clinical_reasoning": 86.0,
+    "evidence_reasoning": 76.0,
+    "claim_verification": 94.0
+  },
+  "parse_rates_strict": {
+    "med_knowledge": 67.0,
+    "clinical_reasoning": 45.0,
+    "evidence_reasoning": 76.0,
+    "claim_verification": 94.0
+  },
+  "scores_strict": {
+    "med_knowledge": 40.0,
+    "clinical_reasoning": 25.0,
+    "evidence_reasoning": 40.0,
+    "claim_verification": 52.1
+  }
 }
