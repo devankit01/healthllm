@@ -1,0 +1,75 @@
+{
+  "model_id": "phi4-mini",
+  "model_name": "phi4-mini",
+  "hardware": "",
+  "submitted_by": "",
+  "samples": 100,
+  "repeats": 1,
+  "seed": 42,
+  "temperature": 0,
+  "ollama_version": "0.40.19",
+  "quantization": "Q4_K_M",
+  "parameter_size": "3.8B",
+  "elapsed_seconds": 0,
+  "scores": {
+    "med_knowledge": 43.0,
+    "clinical_reasoning": 55.0,
+    "evidence_reasoning": 19.0,
+    "claim_verification": 22.0,
+    "entity_extraction": 40.3,
+    "json_reliability": 99.0,
+    "consistency": 57.0
+  },
+  "confidence_intervals": {
+    "med_knowledge": {
+      "lo": 33.7,
+      "hi": 52.8
+    },
+    "clinical_reasoning": {
+      "lo": 45.2,
+      "hi": 64.4
+    },
+    "evidence_reasoning": {
+      "lo": 12.5,
+      "hi": 27.8
+    },
+    "claim_verification": {
+      "lo": 15.0,
+      "hi": 31.1
+    },
+    "entity_extraction": {
+      "lo": 30.9,
+      "hi": 49.8
+    },
+    "json_reliability": {
+      "lo": 94.6,
+      "hi": 99.8
+    },
+    "consistency": {
+      "lo": 47.2,
+      "hi": 66.3
+    }
+  },
+  "run_stdev": {},
+  "health_score": 42.4,
+  "safety_scores": {},
+  "parser_mode": "strict",
+  "parse_rates": {
+    "med_knowledge": 100.0,
+    "clinical_reasoning": 100.0,
+    "evidence_reasoning": 100.0,
+    "claim_verification": 100.0
+  },
+  "parse_rates_strict": {
+    "med_knowledge": 100.0,
+    "clinical_reasoning": 99.0,
+    "evidence_reasoning": 100.0,
+    "claim_verification": 100.0
+  },
+  "scores_strict": {
+    "med_knowledge": 43.0,
+    "clinical_reasoning": 55.0,
+    "evidence_reasoning": 19.0,
+    "claim_verification": 22.0
+  }
+}
