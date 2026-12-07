@@ -21469,5 +21469,528 @@
       "ner"
     ],
     "featured": false
+  },
+  {
+    "id": "snu-bdai-palbot-clinical-bert",
+    "name": "palbot clinical bert",
+    "developer": "snu-bdai",
+    "params": "?",
+    "params_size": "small",
+    "medical_tuned": true,
+    "license": "unknown",
+    "license_type": "open-weights",
+    "hf": "snu-bdai/palbot-clinical-bert",
+    "ollama": null,
+    "specialty": [
+      "bert-based"
+    ],
+    "usecase": "Open health LLM suitable for bert based tasks.",
+    "strength": "Bert based, clinical reasoning.",
+    "tags": [
+      "bert-based",
+      "clinical-reasoning"
+    ],
+    "featured": false
+  },
+  {
+    "id": "cja5553-bio-clinicalbert-mimic-iv-in-hospital-mortality-prediction-lora-ti",
+    "name": "Bio ClinicalBERT MIMIC IV in hospital mortality prediction lora ti",
+    "developer": "cja5553",
+    "params": "?",
+    "params_size": "small",
+    "medical_tuned": true,
+    "license": "unknown",
+    "license_type": "open-weights",
+    "hf": "cja5553/Bio_ClinicalBERT_MIMIC_IV_in_hospital_mortality_prediction_lora_ti",
+    "ollama": null,
+    "specialty": [
+      "bert-based"
+    ],
+    "usecase": "Open health LLM suitable for bert based tasks.",
+    "strength": "Bert based, clinical reasoning.",
+    "tags": [
+      "bert-based",
+      "clinical-reasoning"
+    ],
+    "featured": false
+  },
+  {
+    "id": "crisu8-bert-finetuned-ner-clinical-plncmm-large-15",
+    "name": "bert finetuned ner clinical plncmm large 15",
+    "developer": "crisU8",
+    "params": "?",
+    "params_size": "small",
+    "medical_tuned": true,
+    "license": "unknown",
+    "license_type": "open-weights",
+    "hf": "crisU8/bert-finetuned-ner-clinical-plncmm-large-15",
+    "ollama": null,
+    "specialty": [
+      "bert-based"
+    ],
+    "usecase": "Open health LLM suitable for bert based tasks.",
+    "strength": "Bert based, clinical reasoning, ner.",
+    "tags": [
+      "bert-based",
+      "clinical-reasoning",
+      "ner"
+    ],
+    "featured": false
+  },
+  {
+    "id": "cja5553-bio-clinicalbert-mimic-iv-after-icu-hospital-stay-more-than-3-days-prediction-lora-ti",
+    "name": "Bio ClinicalBERT MIMIC IV after ICU hospital stay more than 3 days prediction lora ti",
+    "developer": "cja5553",
+    "params": "?",
+    "params_size": "small",
+    "medical_tuned": true,
+    "license": "unknown",
+    "license_type": "open-weights",
+    "hf": "cja5553/Bio_ClinicalBERT_MIMIC_IV_after_ICU_hospital_stay_more_than_3_days_prediction_lora_ti",
+    "ollama": null,
+    "specialty": [
+      "bert-based"
+    ],
+    "usecase": "Open health LLM suitable for bert based tasks.",
+    "strength": "Bert based, clinical reasoning.",
+    "tags": [
+      "bert-based",
+      "clinical-reasoning"
+    ],
+    "featured": false
+  },
+  {
+    "id": "suryakiran786-5-stratified-cv-bio-clinicalbert-multiclass-focal-loss-seed-42-complete-data-0",
+    "name": "5 stratified cv bio clinicalbert multiclass focal loss seed 42 complete data 0",
+    "developer": "suryakiran786",
+    "params": "?",
+    "params_size": "small",
+    "medical_tuned": true,
+    "license": "unknown",
+    "license_type": "open-weights",
+    "hf": "suryakiran786/5-stratified-cv-bio-clinicalbert-multiclass-focal-loss-seed-42-complete-data-0",
+    "ollama": null,
+    "specialty": [
+      "bert-based"
+    ],
+    "usecase": "Open health LLM suitable for bert based tasks.",
+    "strength": "Bert based, clinical reasoning.",
+    "tags": [
+      "bert-based",
+      "clinical-reasoning"
+    ],
+    "featured": false
+  },
+  {
+    "id": "suryakiran786-5-fold-multilabel-cv-bio-clinicalbert-multilabel-focal-loss-seed-42-complete-data-1",
+    "name": "5 fold multilabel cv bio clinicalbert multilabel focal loss seed 42 complete data 1",
+    "developer": "suryakiran786",
+    "params": "?",
+    "params_size": "small",
+    "medical_tuned": true,
+    "license": "unknown",
+    "license_type": "open-weights",
+    "hf": "suryakiran786/5-fold-multilabel-cv-bio-clinicalbert-multilabel-focal-loss-seed-42-complete-data-1",
+    "ollama": null,
+    "specialty": [
+      "bert-based"
+    ],
+    "usecase": "Open health LLM suitable for bert based tasks.",
+    "strength": "Bert based, clinical reasoning.",
+    "tags": [
+      "bert-based",
+      "clinical-reasoning"
+    ],
+    "featured": false
+  },
+  {
+    "id": "crisu8-bert-finetuned-ner-clinical-plncmm-10",
+    "name": "bert finetuned ner clinical plncmm 10",
+    "developer": "crisU8",
+    "params": "?",
+    "params_size": "small",
+    "medical_tuned": true,
+    "license": "unknown",
+    "license_type": "open-weights",
+    "hf": "crisU8/bert-finetuned-ner-clinical-plncmm-10",
+    "ollama": null,
+    "specialty": [
+      "bert-based"
+    ],
+    "usecase": "Open health LLM suitable for bert based tasks.",
+    "strength": "Bert based, clinical reasoning, ner.",
+    "tags": [
+      "bert-based",
+      "clinical-reasoning",
+      "ner"
+    ],
+    "featured": false
+  },
+  {
+    "id": "crisu8-bert-finetuned-ner-clinical-plncmm-large-19",
+    "name": "bert finetuned ner clinical plncmm large 19",
+    "developer": "crisU8",
+    "params": "?",
+    "params_size": "small",
+    "medical_tuned": true,
+    "license": "unknown",
+    "license_type": "open-weights",
+    "hf": "crisU8/bert-finetuned-ner-clinical-plncmm-large-19",
+    "ollama": null,
+    "specialty": [
+      "bert-based"
+    ],
+    "usecase": "Open health LLM suitable for bert based tasks.",
+    "strength": "Bert based, clinical reasoning, ner.",
+    "tags": [
+      "bert-based",
+      "clinical-reasoning",
+      "ner"
+    ],
+    "featured": false
+  },
+  {
+    "id": "jamescallander-mediphi-pubmed-w8a8-g128-rk3588.rkllm",
+    "name": "MediPhi PubMed w8a8 g128 rk3588.rkllm",
+    "developer": "jamescallander",
+    "params": "?",
+    "params_size": "small",
+    "medical_tuned": true,
+    "license": "unknown",
+    "license_type": "open-weights",
+    "hf": "jamescallander/MediPhi-PubMed_w8a8_g128_rk3588.rkllm",
+    "ollama": null,
+    "specialty": [
+      "biomedical"
+    ],
+    "usecase": "Open health LLM suitable for biomedical tasks.",
+    "strength": "Biomedical, clinical reasoning, general.",
+    "tags": [
+      "biomedical",
+      "clinical-reasoning",
+      "general",
+      "medical-qa"
+    ],
+    "featured": false
+  },
+  {
+    "id": "pubmed-ophtha-pubmed-ophtha-clip-vit-b-16",
+    "name": "PubMed Ophtha CLIP ViT B 16",
+    "developer": "pubmed-ophtha",
+    "params": "?",
+    "params_size": "small",
+    "medical_tuned": true,
+    "license": "unknown",
+    "license_type": "open-weights",
+    "hf": "pubmed-ophtha/PubMed-Ophtha-CLIP-ViT-B-16",
+    "ollama": null,
+    "specialty": [
+      "biomedical"
+    ],
+    "usecase": "Open health LLM suitable for biomedical tasks.",
+    "strength": "Biomedical, medical qa, radiology.",
+    "tags": [
+      "biomedical",
+      "medical-qa",
+      "radiology"
+    ],
+    "featured": false
+  },
+  {
+    "id": "healx-gpt-2-pubmed-large",
+    "name": "gpt 2 pubmed large",
+    "developer": "healx",
+    "params": "?",
+    "params_size": "small",
+    "medical_tuned": true,
+    "license": "unknown",
+    "license_type": "open-weights",
+    "hf": "healx/gpt-2-pubmed-large",
+    "ollama": null,
+    "specialty": [
+      "biomedical"
+    ],
+    "usecase": "Open health LLM suitable for biomedical tasks.",
+    "strength": "Biomedical.",
+    "tags": [
+      "biomedical"
+    ],
+    "featured": false
+  },
+  {
+    "id": "jialicheng-ddi-pubmedbert-abstract",
+    "name": "ddi pubmedbert abstract",
+    "developer": "jialicheng",
+    "params": "?",
+    "params_size": "small",
+    "medical_tuned": true,
+    "license": "unknown",
+    "license_type": "open-weights",
+    "hf": "jialicheng/ddi-pubmedbert-abstract",
+    "ollama": null,
+    "specialty": [
+      "bert-based"
+    ],
+    "usecase": "Open health LLM suitable for bert based tasks.",
+    "strength": "Bert based, biomedical, general.",
+    "tags": [
+      "bert-based",
+      "biomedical",
+      "general"
+    ],
+    "featured": false
+  },
+  {
+    "id": "jialicheng-ddi-pubmedbert-fulltext",
+    "name": "ddi pubmedbert fulltext",
+    "developer": "jialicheng",
+    "params": "?",
+    "params_size": "small",
+    "medical_tuned": true,
+    "license": "unknown",
+    "license_type": "open-weights",
+    "hf": "jialicheng/ddi-pubmedbert-fulltext",
+    "ollama": null,
+    "specialty": [
+      "bert-based"
+    ],
+    "usecase": "Open health LLM suitable for bert based tasks.",
+    "strength": "Bert based, biomedical, general.",
+    "tags": [
+      "bert-based",
+      "biomedical",
+      "general"
+    ],
+    "featured": false
+  },
+  {
+    "id": "siris-lab-aiobioents-core-pubmedbert-full",
+    "name": "AIObioEnts core pubmedbert full",
+    "developer": "SIRIS-Lab",
+    "params": "?",
+    "params_size": "small",
+    "medical_tuned": true,
+    "license": "unknown",
+    "license_type": "open-weights",
+    "hf": "SIRIS-Lab/AIObioEnts-core-pubmedbert-full",
+    "ollama": null,
+    "specialty": [
+      "bert-based"
+    ],
+    "usecase": "Open health LLM suitable for bert based tasks.",
+    "strength": "Bert based, biomedical, ner.",
+    "tags": [
+      "bert-based",
+      "biomedical",
+      "ner"
+    ],
+    "featured": false
+  },
+  {
+    "id": "sofia-todeschini-pubmedelectra-litcovid-v1.3.1",
+    "name": "PubMedELECTRA LitCovid v1.3.1",
+    "developer": "sofia-todeschini",
+    "params": "?",
+    "params_size": "small",
+    "medical_tuned": true,
+    "license": "unknown",
+    "license_type": "open-weights",
+    "hf": "sofia-todeschini/PubMedELECTRA-LitCovid-v1.3.1",
+    "ollama": null,
+    "specialty": [
+      "bert-based"
+    ],
+    "usecase": "Open health LLM suitable for bert based tasks.",
+    "strength": "Bert based, biomedical, general.",
+    "tags": [
+      "bert-based",
+      "biomedical",
+      "general"
+    ],
+    "featured": false
+  },
+  {
+    "id": "sofia-todeschini-pubmedbert-large-litcovid-v1.3.1",
+    "name": "PubMedBERT Large LitCovid v1.3.1",
+    "developer": "sofia-todeschini",
+    "params": "?",
+    "params_size": "small",
+    "medical_tuned": true,
+    "license": "unknown",
+    "license_type": "open-weights",
+    "hf": "sofia-todeschini/PubMedBERT-Large-LitCovid-v1.3.1",
+    "ollama": null,
+    "specialty": [
+      "bert-based"
+    ],
+    "usecase": "Open health LLM suitable for bert based tasks.",
+    "strength": "Bert based, biomedical, general.",
+    "tags": [
+      "bert-based",
+      "biomedical",
+      "general"
+    ],
+    "featured": false
+  },
+  {
+    "id": "pdbeurope-biomednlp-pubmedbert-proteinstructure-ner-v3.1",
+    "name": "BiomedNLP PubMedBERT ProteinStructure NER v3.1",
+    "developer": "PDBEurope",
+    "params": "?",
+    "params_size": "small",
+    "medical_tuned": true,
+    "license": "unknown",
+    "license_type": "open-weights",
+    "hf": "PDBEurope/BiomedNLP-PubMedBERT-ProteinStructure-NER-v3.1",
+    "ollama": null,
+    "specialty": [
+      "bert-based"
+    ],
+    "usecase": "Open health LLM suitable for bert based tasks.",
+    "strength": "Bert based, biomedical, ner.",
+    "tags": [
+      "bert-based",
+      "biomedical",
+      "ner"
+    ],
+    "featured": false
+  },
+  {
+    "id": "sofia-todeschini-pubmedbert-litcovid-v1.3.1",
+    "name": "PubMedBERT LitCovid v1.3.1",
+    "developer": "sofia-todeschini",
+    "params": "?",
+    "params_size": "small",
+    "medical_tuned": true,
+    "license": "unknown",
+    "license_type": "open-weights",
+    "hf": "sofia-todeschini/PubMedBERT-LitCovid-v1.3.1",
+    "ollama": null,
+    "specialty": [
+      "bert-based"
+    ],
+    "usecase": "Open health LLM suitable for bert based tasks.",
+    "strength": "Bert based, biomedical, general.",
+    "tags": [
+      "bert-based",
+      "biomedical",
+      "general"
+    ],
+    "featured": false
+  },
+  {
+    "id": "jerjes-smollm2-135m-instruct-braingpt-pubmedqa",
+    "name": "SmolLM2 135M Instruct brainGPT pubmedQA",
+    "developer": "Jerjes",
+    "params": "?",
+    "params_size": "small",
+    "medical_tuned": true,
+    "license": "unknown",
+    "license_type": "open-weights",
+    "hf": "Jerjes/SmolLM2-135M-Instruct-brainGPT-pubmedQA",
+    "ollama": null,
+    "specialty": [
+      "biomedical"
+    ],
+    "usecase": "Open health LLM suitable for biomedical tasks.",
+    "strength": "Biomedical, general, llama based.",
+    "tags": [
+      "biomedical",
+      "general",
+      "llama-based"
+    ],
+    "featured": false
+  },
+  {
+    "id": "bigwiz83-sapbert-from-pubmedbert-squad2",
+    "name": "sapbert from pubmedbert squad2",
+    "developer": "bigwiz83",
+    "params": "?",
+    "params_size": "small",
+    "medical_tuned": true,
+    "license": "unknown",
+    "license_type": "open-weights",
+    "hf": "bigwiz83/sapbert-from-pubmedbert-squad2",
+    "ollama": null,
+    "specialty": [
+      "bert-based"
+    ],
+    "usecase": "Open health LLM suitable for bert based tasks.",
+    "strength": "Bert based, biomedical, medical qa.",
+    "tags": [
+      "bert-based",
+      "biomedical",
+      "medical-qa"
+    ],
+    "featured": false
+  },
+  {
+    "id": "qiiofragnarok-pubmed-instruct-tinyllama-no-clm-finetuned",
+    "name": "PubMed instruct TinyLlama no CLM finetuned",
+    "developer": "QiiofRagnarok",
+    "params": "?",
+    "params_size": "small",
+    "medical_tuned": true,
+    "license": "unknown",
+    "license_type": "open-weights",
+    "hf": "QiiofRagnarok/PubMed-instruct-TinyLlama-no_CLM-finetuned",
+    "ollama": null,
+    "specialty": [
+      "biomedical"
+    ],
+    "usecase": "Open health LLM suitable for biomedical tasks.",
+    "strength": "Biomedical, general, llama based.",
+    "tags": [
+      "biomedical",
+      "general",
+      "llama-based"
+    ],
+    "featured": false
+  },
+  {
+    "id": "mothmalone-llama3.2-3b-to-1b-pubmedqa-distilled-verfinal1",
+    "name": "Llama3.2 3B to 1B PubmedQA Distilled verfinal1",
+    "developer": "MothMalone",
+    "params": "3B",
+    "params_size": "small",
+    "medical_tuned": true,
+    "license": "unknown",
+    "license_type": "open-weights",
+    "hf": "MothMalone/Llama3.2-3B-to-1B-PubmedQA-Distilled-verfinal1",
+    "ollama": null,
+    "specialty": [
+      "biomedical"
+    ],
+    "usecase": "Open health LLM suitable for biomedical tasks.",
+    "strength": "Biomedical, general, llama based.",
+    "tags": [
+      "biomedical",
+      "general",
+      "llama-based"
+    ],
+    "featured": false
+  },
+  {
+    "id": "khanfarabi1234-biomednlp-pubmedbert-base-uncased-abstract-fulltext-finetuned-localization",
+    "name": "BiomedNLP PubMedBERT base uncased abstract fulltext finetuned localization",
+    "developer": "khanfarabi1234",
+    "params": "?",
+    "params_size": "small",
+    "medical_tuned": true,
+    "license": "unknown",
+    "license_type": "open-weights",
+    "hf": "khanfarabi1234/BiomedNLP-PubMedBERT-base-uncased-abstract-fulltext-finetuned-localization",
+    "ollama": null,
+    "specialty": [
+      "bert-based"
+    ],
+    "usecase": "Open health LLM suitable for bert based tasks.",
+    "strength": "Bert based, biomedical, general.",
+    "tags": [
+      "bert-based",
+      "biomedical",
+      "general"
+    ],
+    "featured": false
   }
 ]
