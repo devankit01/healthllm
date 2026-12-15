@@ -3,61 +3,73 @@
   "model_name": "deepseek-r1:7b",
   "hardware": "",
   "submitted_by": "",
-  "samples": 100,
+  "samples": 5,
   "repeats": 1,
   "seed": 42,
   "temperature": 0,
-  "ollama_version": "0.40.17",
+  "ollama_version": "0.40.18",
   "quantization": "Q4_K_M",
   "parameter_size": "7.6B",
   "elapsed_seconds": 0,
   "scores": {
-    "med_knowledge": 24.0,
-    "clinical_reasoning": 1.0,
-    "evidence_reasoning": 0.0,
-    "claim_verification": 0.0,
-    "entity_extraction": 34.6,
-    "json_reliability": 96.0,
-    "consistency": 13.0
+    "med_knowledge": 80.0,
+    "clinical_reasoning": 20.0,
+    "evidence_reasoning": 40.0,
+    "claim_verification": 80.0,
+    "entity_extraction": 34.8,
+    "json_reliability": 100.0,
+    "consistency": 40.0
   },
   "confidence_intervals": {
     "med_knowledge": {
-      "lo": 16.7,
-      "hi": 33.2
+      "lo": 37.6,
+      "hi": 96.4
     },
     "clinical_reasoning": {
-      "lo": 0.2,
-      "hi": 5.4
+      "lo": 3.6,
+      "hi": 62.4
     },
     "evidence_reasoning": {
-      "lo": 0.0,
-      "hi": 3.7
+      "lo": 11.8,
+      "hi": 76.9
     },
     "claim_verification": {
-      "lo": 0.0,
-      "hi": 3.7
+      "lo": 37.6,
+      "hi": 96.4
     },
     "entity_extraction": {
-      "lo": 26.4,
-      "hi": 44.7
+      "lo": 11.8,
+      "hi": 76.9
     },
     "json_reliability": {
-      "lo": 90.2,
-      "hi": 98.4
+      "lo": 56.6,
+      "hi": 100.0
     },
     "consistency": {
-      "lo": 7.8,
-      "hi": 21.0
+      "lo": 11.8,
+      "hi": 76.9
     }
   },
   "run_stdev": {},
-  "health_score": 16.3,
+  "health_score": 52.2,
   "safety_scores": {},
   "parser_mode": "lenient_strip_thinking",
   "parse_rates": {
-    "med_knowledge": 45.0,
-    "clinical_reasoning": 1.0,
-    "evidence_reasoning": 0.0,
-    "claim_verification": 1.0
+    "med_knowledge": 100.0,
+    "clinical_reasoning": 60.0,
+    "evidence_reasoning": 60.0,
+    "claim_verification": 100.0
+  },
+  "parse_rates_strict": {
+    "med_knowledge": 100.0,
+    "clinical_reasoning": 60.0,
+    "evidence_reasoning": 60.0,
+    "claim_verification": 100.0
+  },
+  "scores_strict": {
+    "med_knowledge": 80.0,
+    "clinical_reasoning": 20.0,
+    "evidence_reasoning": 40.0,
+    "claim_verification": 80.0
   }
 }

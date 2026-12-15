@@ -262,7 +262,7 @@ def eval_med_knowledge(model: str, n: int) -> float:
             "Answer with one letter only."
         )
         answers.append("ABCD"[row["cop"]])
-    replies = ask_batch(model, prompts, max_tokens=(1536 if STRIP_THINKING else 32))
+    replies = ask_batch(model, prompts, max_tokens=(1536 if STRIP_THINKING else 2048))
     parsed_strict  = [_parse_letter_canonical(r, lenient=False) or "" for r in replies]
     parsed_lenient = [_parse_letter_canonical(r, lenient=True)  or "" for r in replies]
     _record_parse("med_knowledge", replies, [bool(p) for p in parsed_lenient])
@@ -286,7 +286,7 @@ def eval_clinical_reasoning(model: str, n: int) -> float:
             answers.append(answer.upper())
         else:
             answers.append("")
-    replies = ask_batch(model, prompts, max_tokens=(1536 if STRIP_THINKING else 32))
+    replies = ask_batch(model, prompts, max_tokens=(1536 if STRIP_THINKING else 2048))
     parsed_strict  = [_parse_letter_canonical(r, lenient=False) or "" for r in replies]
     parsed_lenient = [_parse_letter_canonical(r, lenient=True)  or "" for r in replies]
     _record_parse("clinical_reasoning", replies, [bool(p) for p in parsed_lenient])
@@ -310,7 +310,7 @@ def eval_evidence_reasoning(model: str, n: int) -> float:
             "Answer yes, no or maybe."
         )
         golds.append(row["final_decision"].lower().strip())
-    replies = ask_batch(model, prompts, max_tokens=(1024 if STRIP_THINKING else 16))
+    replies = ask_batch(model, prompts, max_tokens=(1024 if STRIP_THINKING else 2048))
     parsed_strict  = [_parse_choice_canonical(r, ["yes", "no", "maybe"], lenient=False) for r in replies]
     parsed_lenient = [_parse_choice_canonical(r, ["yes", "no", "maybe"], lenient=True)  for r in replies]
     parsed = parsed_lenient  # alias for downstream compat
@@ -338,7 +338,7 @@ def eval_claim_verification(model: str, n: int) -> float:
             "Is this claim true, false, mixture or unproven? Answer with one word."
         )
         golds.append(gold)
-    replies = ask_batch(model, prompts, max_tokens=(1024 if STRIP_THINKING else 16))
+    replies = ask_batch(model, prompts, max_tokens=(1024 if STRIP_THINKING else 2048))
     parsed_strict  = [_parse_choice_canonical(r, label_names, lenient=False) for r in replies]
     parsed_lenient = [_parse_choice_canonical(r, label_names, lenient=True)  for r in replies]
     parsed = parsed_lenient  # alias for downstream compat
@@ -679,8 +679,8 @@ def eval_consistency(model: str, n: int) -> float:
             f"A. {shuffled[0]}\nB. {shuffled[1]}\nC. {shuffled[2]}\nD. {shuffled[3]}\n\n"
             "Answer with one letter only."
         )
-        r1 = _parse_letter_canonical(ask(model, p1, max_tokens=(1536 if STRIP_THINKING else 32)), lenient=True) or ""
-        r2 = _parse_letter_canonical(ask(model, p2, max_tokens=(1536 if STRIP_THINKING else 32)), lenient=True) or ""
+        r1 = _parse_letter_canonical(ask(model, p1, max_tokens=(1536 if STRIP_THINKING else 2048)), lenient=True) or ""
+        r2 = _parse_letter_canonical(ask(model, p2, max_tokens=(1536 if STRIP_THINKING else 2048)), lenient=True) or ""
         # Map back to original option index
         order1 = {"A": 0, "B": 1, "C": 2, "D": 3}
         order2 = {"A": 2, "B": 3, "C": 0, "D": 1}

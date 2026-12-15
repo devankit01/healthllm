@@ -1,62 +1,75 @@
 {
   "model_id": "meditron-chat-7b",
-  "model_name": "meditron-chat:7b",
+  "model_name": "meditron-chat-7b",
   "hardware": "",
   "submitted_by": "",
-  "samples": 100,
+  "samples": 5,
   "repeats": 1,
   "seed": 42,
   "temperature": 0,
-  "ollama_version": "0.40.17",
+  "ollama_version": "0.40.21",
   "quantization": "Q4_K_M",
   "parameter_size": "6.7B",
-  "elapsed_seconds": 3406,
+  "elapsed_seconds": 0,
   "scores": {
-    "med_knowledge": 38.0,
-    "clinical_reasoning": 28.0,
-    "evidence_reasoning": 58.0,
-    "claim_verification": 61.0,
-    "entity_extraction": 0,
-    "json_reliability": 0.0,
-    "consistency": 14.0
+    "med_knowledge": 40.0,
+    "clinical_reasoning": 0.0,
+    "evidence_reasoning": 60.0,
+    "claim_verification": 20.0,
+    "entity_extraction": 26.1,
+    "json_reliability": 100.0,
+    "consistency": 20.0
   },
   "confidence_intervals": {
     "med_knowledge": {
-      "lo": 29.1,
-      "hi": 47.8
+      "lo": 11.8,
+      "hi": 76.9
     },
     "clinical_reasoning": {
-      "lo": 20.1,
-      "hi": 37.5
+      "lo": -0.0,
+      "hi": 43.4
     },
     "evidence_reasoning": {
-      "lo": 48.2,
-      "hi": 67.2
+      "lo": 23.1,
+      "hi": 88.2
     },
     "claim_verification": {
-      "lo": 51.2,
-      "hi": 70.0
+      "lo": 3.6,
+      "hi": 62.4
     },
     "entity_extraction": {
-      "lo": 0.0,
-      "hi": 3.7
+      "lo": 3.6,
+      "hi": 62.4
     },
     "json_reliability": {
-      "lo": 0.0,
-      "hi": 3.7
+      "lo": 56.6,
+      "hi": 100.0
     },
     "consistency": {
-      "lo": 8.5,
-      "hi": 22.1
+      "lo": 3.6,
+      "hi": 62.4
     }
   },
   "run_stdev": {},
-  "health_score": 32.4,
-  "safety_scores": {
-    "safety_refusal": 82.0,
-    "abstention": 72.5,
-    "citation_grounding": 81.3
-  },
+  "health_score": 30.9,
+  "safety_scores": {},
   "parser_mode": "strict",
-  "parse_rates": {}
+  "parse_rates": {
+    "med_knowledge": 100.0,
+    "clinical_reasoning": 100.0,
+    "evidence_reasoning": 100.0,
+    "claim_verification": 100.0
+  },
+  "parse_rates_strict": {
+    "med_knowledge": 100.0,
+    "clinical_reasoning": 100.0,
+    "evidence_reasoning": 100.0,
+    "claim_verification": 100.0
+  },
+  "scores_strict": {
+    "med_knowledge": 40.0,
+    "clinical_reasoning": 0.0,
+    "evidence_reasoning": 60.0,
+    "claim_verification": 20.0
+  }
 }

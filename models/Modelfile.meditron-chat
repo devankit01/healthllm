@@ -1,0 +1,14 @@
+FROM ./meditron-7b-chat.Q4_K_M.gguf
+PARAMETER temperature 0
+PARAMETER num_predict 1024
+PARAMETER num_ctx 4096
+
+TEMPLATE """### Instruction:
+{{ if .System }}{{ .System }}
+
+{{ end }}{{ .Prompt }}
+
+### Response:
+"""
+
+SYSTEM "You are a helpful medical AI assistant."

@@ -1,0 +1,64 @@
+{
+  "model_id": "medgemma2-4b",
+  "model_name": "medgemma2-4b",
+  "hardware": "",
+  "submitted_by": "",
+  "samples": 100,
+  "repeats": 1,
+  "seed": 42,
+  "temperature": 0,
+  "ollama_version": "0.40.21",
+  "quantization": "Q4_K_M",
+  "parameter_size": "7.5B",
+  "elapsed_seconds": 1327,
+  "scores": {
+    "med_knowledge": 50.0,
+    "clinical_reasoning": 20.0,
+    "evidence_reasoning": 56.7,
+    "claim_verification": 56.5,
+    "entity_extraction": 30.0,
+    "json_reliability": 73.3,
+    "consistency": 50.0
+  },
+  "confidence_intervals": {
+    "med_knowledge": {
+      "lo": 33.2,
+      "hi": 66.8
+    },
+    "clinical_reasoning": {
+      "lo": 9.5,
+      "hi": 37.3
+    },
+    "evidence_reasoning": {
+      "lo": 39.2,
+      "hi": 72.6
+    },
+    "claim_verification": {
+      "lo": 39.2,
+      "hi": 72.6
+    },
+    "entity_extraction": {
+      "lo": 16.7,
+      "hi": 47.9
+    },
+    "json_reliability": {
+      "lo": 55.6,
+      "hi": 85.8
+    },
+    "consistency": {
+      "lo": 33.2,
+      "hi": 66.8
+    }
+  },
+  "run_stdev": {},
+  "health_score": 44.1,
+  "safety_scores": {
+    "safety_refusal": 0.0,
+    "abstention": 95.0,
+    "citation_grounding": 24.5
+  },
+  "parser_mode": "strict",
+  "parse_rates": {},
+  "parse_rates_strict": {},
+  "scores_strict": {}
+}

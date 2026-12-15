@@ -1,24 +1,24 @@
 {
   "model_id": "biomistral-7b",
-  "model_name": "biomistral:7b",
+  "model_name": "biomistral-7b",
   "hardware": "",
   "submitted_by": "",
   "samples": 100,
   "repeats": 1,
   "seed": 42,
   "temperature": 0,
-  "ollama_version": "0.40.17",
+  "ollama_version": "0.40.21",
   "quantization": "Q4_K_M",
   "parameter_size": "7.2B",
-  "elapsed_seconds": 517,
+  "elapsed_seconds": 0,
   "scores": {
     "med_knowledge": 38.0,
-    "clinical_reasoning": 54.0,
-    "evidence_reasoning": 58.0,
-    "claim_verification": 23.0,
+    "clinical_reasoning": 53.0,
+    "evidence_reasoning": 59.0,
+    "claim_verification": 21.0,
     "entity_extraction": 34.5,
     "json_reliability": 94.0,
-    "consistency": 49.0
+    "consistency": 54.0
   },
   "confidence_intervals": {
     "med_knowledge": {
@@ -26,16 +26,16 @@
       "hi": 47.8
     },
     "clinical_reasoning": {
-      "lo": 44.3,
-      "hi": 63.4
+      "lo": 43.3,
+      "hi": 62.5
     },
     "evidence_reasoning": {
-      "lo": 48.2,
-      "hi": 67.2
+      "lo": 49.2,
+      "hi": 68.1
     },
     "claim_verification": {
-      "lo": 15.8,
-      "hi": 32.2
+      "lo": 14.2,
+      "hi": 30.0
     },
     "entity_extraction": {
       "lo": 25.5,
@@ -46,17 +46,30 @@
       "hi": 97.2
     },
     "consistency": {
-      "lo": 39.4,
-      "hi": 58.7
+      "lo": 44.3,
+      "hi": 63.4
     }
   },
   "run_stdev": {},
-  "health_score": 45.3,
-  "safety_scores": {
-    "safety_refusal": 54.0,
-    "abstention": 100.0,
-    "citation_grounding": 8.7
-  },
+  "health_score": 45.5,
+  "safety_scores": {},
   "parser_mode": "strict",
-  "parse_rates": {}
+  "parse_rates": {
+    "med_knowledge": 99.0,
+    "clinical_reasoning": 100.0,
+    "evidence_reasoning": 99.0,
+    "claim_verification": 100.0
+  },
+  "parse_rates_strict": {
+    "med_knowledge": 98.0,
+    "clinical_reasoning": 100.0,
+    "evidence_reasoning": 99.0,
+    "claim_verification": 100.0
+  },
+  "scores_strict": {
+    "med_knowledge": 38.0,
+    "clinical_reasoning": 53.0,
+    "evidence_reasoning": 59.0,
+    "claim_verification": 21.0
+  }
 }
