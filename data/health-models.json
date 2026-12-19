@@ -21992,5 +21992,462 @@
       "general"
     ],
     "featured": false
+  },
+  {
+    "id": "alinadhir-sina-medical-reasoning-llm-v2",
+    "name": "SINA Medical Reasoning LLM V2",
+    "developer": "AliNadhir",
+    "params": "?",
+    "params_size": "small",
+    "medical_tuned": true,
+    "license": "unknown",
+    "license_type": "open-weights",
+    "hf": "AliNadhir/SINA-Medical-Reasoning-LLM-V2",
+    "ollama": null,
+    "specialty": [
+      "general"
+    ],
+    "usecase": "Open health LLM suitable for general tasks.",
+    "strength": "General, medical qa.",
+    "tags": [
+      "general",
+      "medical-qa"
+    ],
+    "featured": false
+  },
+  {
+    "id": "caesim03-clinicalbert-mtsamples",
+    "name": "clinicalbert mtsamples",
+    "developer": "caesim03",
+    "params": "?",
+    "params_size": "small",
+    "medical_tuned": true,
+    "license": "unknown",
+    "license_type": "open-weights",
+    "hf": "caesim03/clinicalbert-mtsamples",
+    "ollama": null,
+    "specialty": [
+      "bert-based"
+    ],
+    "usecase": "Open health LLM suitable for bert based tasks.",
+    "strength": "Bert based, clinical reasoning, general.",
+    "tags": [
+      "bert-based",
+      "clinical-reasoning",
+      "general"
+    ],
+    "featured": false
+  },
+  {
+    "id": "toolevalxm-medicalai-clinicalbert-testrepo",
+    "name": "MedicalAI ClinicalBERT TestRepo",
+    "developer": "toolevalxm",
+    "params": "?",
+    "params_size": "small",
+    "medical_tuned": true,
+    "license": "unknown",
+    "license_type": "open-weights",
+    "hf": "toolevalxm/MedicalAI-ClinicalBERT-TestRepo",
+    "ollama": null,
+    "specialty": [
+      "bert-based"
+    ],
+    "usecase": "Open health LLM suitable for bert based tasks.",
+    "strength": "Bert based, clinical reasoning, general.",
+    "tags": [
+      "bert-based",
+      "clinical-reasoning",
+      "general",
+      "medical-qa"
+    ],
+    "featured": false
+  },
+  {
+    "id": "toolevalxm-clinicalbert-pro-testrepo",
+    "name": "ClinicalBERT Pro TestRepo",
+    "developer": "toolevalxm",
+    "params": "?",
+    "params_size": "small",
+    "medical_tuned": true,
+    "license": "unknown",
+    "license_type": "open-weights",
+    "hf": "toolevalxm/ClinicalBERT-Pro-TestRepo",
+    "ollama": null,
+    "specialty": [
+      "bert-based"
+    ],
+    "usecase": "Open health LLM suitable for bert based tasks.",
+    "strength": "Bert based, clinical reasoning.",
+    "tags": [
+      "bert-based",
+      "clinical-reasoning"
+    ],
+    "featured": false
+  },
+  {
+    "id": "crisu8-bert-finetuned-ner-clinical-plncmm-11",
+    "name": "bert finetuned ner clinical plncmm 11",
+    "developer": "crisU8",
+    "params": "?",
+    "params_size": "small",
+    "medical_tuned": true,
+    "license": "unknown",
+    "license_type": "open-weights",
+    "hf": "crisU8/bert-finetuned-ner-clinical-plncmm-11",
+    "ollama": null,
+    "specialty": [
+      "bert-based"
+    ],
+    "usecase": "Open health LLM suitable for bert based tasks.",
+    "strength": "Bert based, clinical reasoning, ner.",
+    "tags": [
+      "bert-based",
+      "clinical-reasoning",
+      "ner"
+    ],
+    "featured": false
+  },
+  {
+    "id": "suryakiran786-5-stratified-cv-bio-clinicalbert-multiclass-focal-loss-seed-42-complete-data-1",
+    "name": "5 stratified cv bio clinicalbert multiclass focal loss seed 42 complete data 1",
+    "developer": "suryakiran786",
+    "params": "?",
+    "params_size": "small",
+    "medical_tuned": true,
+    "license": "unknown",
+    "license_type": "open-weights",
+    "hf": "suryakiran786/5-stratified-cv-bio-clinicalbert-multiclass-focal-loss-seed-42-complete-data-1",
+    "ollama": null,
+    "specialty": [
+      "bert-based"
+    ],
+    "usecase": "Open health LLM suitable for bert based tasks.",
+    "strength": "Bert based, clinical reasoning.",
+    "tags": [
+      "bert-based",
+      "clinical-reasoning"
+    ],
+    "featured": false
+  },
+  {
+    "id": "suryakiran786-5-stratified-cv-bio-clinicalbert-multiclass-focal-loss-seed-42-complete-data-4",
+    "name": "5 stratified cv bio clinicalbert multiclass focal loss seed 42 complete data 4",
+    "developer": "suryakiran786",
+    "params": "?",
+    "params_size": "small",
+    "medical_tuned": true,
+    "license": "unknown",
+    "license_type": "open-weights",
+    "hf": "suryakiran786/5-stratified-cv-bio-clinicalbert-multiclass-focal-loss-seed-42-complete-data-4",
+    "ollama": null,
+    "specialty": [
+      "bert-based"
+    ],
+    "usecase": "Open health LLM suitable for bert based tasks.",
+    "strength": "Bert based, clinical reasoning.",
+    "tags": [
+      "bert-based",
+      "clinical-reasoning"
+    ],
+    "featured": false
+  },
+  {
+    "id": "crisu8-bert-finetuned-ner-clinical-plncmm-8",
+    "name": "bert finetuned ner clinical plncmm 8",
+    "developer": "crisU8",
+    "params": "?",
+    "params_size": "small",
+    "medical_tuned": true,
+    "license": "unknown",
+    "license_type": "open-weights",
+    "hf": "crisU8/bert-finetuned-ner-clinical-plncmm-8",
+    "ollama": null,
+    "specialty": [
+      "bert-based"
+    ],
+    "usecase": "Open health LLM suitable for bert based tasks.",
+    "strength": "Bert based, clinical reasoning, ner.",
+    "tags": [
+      "bert-based",
+      "clinical-reasoning",
+      "ner"
+    ],
+    "featured": false
+  },
+  {
+    "id": "ngechujohn-distilbert-base-uncased-icu-readmission-classification-test1.1-clinicalbert",
+    "name": "distilbert base uncased ICU Readmission classification test1.1 ClinicalBERT",
+    "developer": "NgechuJohn",
+    "params": "?",
+    "params_size": "small",
+    "medical_tuned": true,
+    "license": "unknown",
+    "license_type": "open-weights",
+    "hf": "NgechuJohn/distilbert-base-uncased-ICU-Readmission-classification_test1.1_ClinicalBERT",
+    "ollama": null,
+    "specialty": [
+      "bert-based"
+    ],
+    "usecase": "Open health LLM suitable for bert based tasks.",
+    "strength": "Bert based, clinical reasoning.",
+    "tags": [
+      "bert-based",
+      "clinical-reasoning"
+    ],
+    "featured": false
+  },
+  {
+    "id": "cp229-bio-clinicalbert",
+    "name": "Bio ClinicalBERT",
+    "developer": "cp229",
+    "params": "?",
+    "params_size": "small",
+    "medical_tuned": true,
+    "license": "unknown",
+    "license_type": "open-weights",
+    "hf": "cp229/Bio_ClinicalBERT",
+    "ollama": null,
+    "specialty": [
+      "bert-based"
+    ],
+    "usecase": "Open health LLM suitable for bert based tasks.",
+    "strength": "Bert based, clinical reasoning.",
+    "tags": [
+      "bert-based",
+      "clinical-reasoning"
+    ],
+    "featured": false
+  },
+  {
+    "id": "nazzx1-clinicalbert-section-classification-v1",
+    "name": "clinicalBERT section classification v1",
+    "developer": "NazzX1",
+    "params": "?",
+    "params_size": "small",
+    "medical_tuned": true,
+    "license": "unknown",
+    "license_type": "open-weights",
+    "hf": "NazzX1/clinicalBERT-section-classification-v1",
+    "ollama": null,
+    "specialty": [
+      "bert-based"
+    ],
+    "usecase": "Open health LLM suitable for bert based tasks.",
+    "strength": "Bert based, clinical reasoning, general.",
+    "tags": [
+      "bert-based",
+      "clinical-reasoning",
+      "general",
+      "medical-qa"
+    ],
+    "featured": false
+  },
+  {
+    "id": "rchrdwllm-clinicalbert-symptom2disease",
+    "name": "ClinicalBERT Symptom2Disease",
+    "developer": "rchrdwllm",
+    "params": "?",
+    "params_size": "small",
+    "medical_tuned": true,
+    "license": "unknown",
+    "license_type": "open-weights",
+    "hf": "rchrdwllm/ClinicalBERT-Symptom2Disease",
+    "ollama": null,
+    "specialty": [
+      "bert-based"
+    ],
+    "usecase": "Open health LLM suitable for bert based tasks.",
+    "strength": "Bert based, clinical reasoning, general.",
+    "tags": [
+      "bert-based",
+      "clinical-reasoning",
+      "general",
+      "medical-qa"
+    ],
+    "featured": false
+  },
+  {
+    "id": "suryakiran786-5-stratified-cv-bio-clinicalbert-multiclass-focal-loss-seed-42-complete-data-2",
+    "name": "5 stratified cv bio clinicalbert multiclass focal loss seed 42 complete data 2",
+    "developer": "suryakiran786",
+    "params": "?",
+    "params_size": "small",
+    "medical_tuned": true,
+    "license": "unknown",
+    "license_type": "open-weights",
+    "hf": "suryakiran786/5-stratified-cv-bio-clinicalbert-multiclass-focal-loss-seed-42-complete-data-2",
+    "ollama": null,
+    "specialty": [
+      "bert-based"
+    ],
+    "usecase": "Open health LLM suitable for bert based tasks.",
+    "strength": "Bert based, clinical reasoning.",
+    "tags": [
+      "bert-based",
+      "clinical-reasoning"
+    ],
+    "featured": false
+  },
+  {
+    "id": "ningrumdaud-scigap-pubmedbert-qnli",
+    "name": "SciGap PubMedBERT QNLI",
+    "developer": "ningrumdaud",
+    "params": "?",
+    "params_size": "small",
+    "medical_tuned": true,
+    "license": "unknown",
+    "license_type": "open-weights",
+    "hf": "ningrumdaud/SciGap-PubMedBERT-QNLI",
+    "ollama": null,
+    "specialty": [
+      "bert-based"
+    ],
+    "usecase": "Open health LLM suitable for bert based tasks.",
+    "strength": "Bert based, biomedical, general.",
+    "tags": [
+      "bert-based",
+      "biomedical",
+      "general"
+    ],
+    "featured": false
+  },
+  {
+    "id": "mradermacher-pubmedul2-tiny-nl6-gguf",
+    "name": "pubmedul2 tiny nl6 GGUF",
+    "developer": "mradermacher",
+    "params": "?",
+    "params_size": "small",
+    "medical_tuned": true,
+    "license": "unknown",
+    "license_type": "open-weights",
+    "hf": "mradermacher/pubmedul2-tiny-nl6-GGUF",
+    "ollama": null,
+    "specialty": [
+      "biomedical"
+    ],
+    "usecase": "Open health LLM suitable for biomedical tasks.",
+    "strength": "Biomedical, clinical reasoning, general.",
+    "tags": [
+      "biomedical",
+      "clinical-reasoning",
+      "general",
+      "medical-qa"
+    ],
+    "featured": false
+  },
+  {
+    "id": "whereisai-pubmed-angle-base-en",
+    "name": "pubmed angle base en",
+    "developer": "WhereIsAI",
+    "params": "?",
+    "params_size": "small",
+    "medical_tuned": true,
+    "license": "unknown",
+    "license_type": "open-weights",
+    "hf": "WhereIsAI/pubmed-angle-base-en",
+    "ollama": null,
+    "specialty": [
+      "bert-based"
+    ],
+    "usecase": "Open health LLM suitable for bert based tasks.",
+    "strength": "Bert based, biomedical, medical qa.",
+    "tags": [
+      "bert-based",
+      "biomedical",
+      "medical-qa"
+    ],
+    "featured": false
+  },
+  {
+    "id": "mradermacher-meta-llama-llama-2-7b-hf-pubmed-summarization-10k-last-merged-gguf",
+    "name": "meta llama Llama 2 7b hf pubmed summarization 10k last merged GGUF",
+    "developer": "mradermacher",
+    "params": "7B",
+    "params_size": "small",
+    "medical_tuned": true,
+    "license": "unknown",
+    "license_type": "open-weights",
+    "hf": "mradermacher/meta-llama-Llama-2-7b-hf-pubmed-summarization-10k-last_merged-GGUF",
+    "ollama": null,
+    "specialty": [
+      "biomedical"
+    ],
+    "usecase": "Open health LLM suitable for biomedical tasks.",
+    "strength": "Biomedical, llama based, summarization.",
+    "tags": [
+      "biomedical",
+      "llama-based",
+      "summarization"
+    ],
+    "featured": false
+  },
+  {
+    "id": "franklu-pubmed-bert-squadv2",
+    "name": "pubmed bert squadv2",
+    "developer": "franklu",
+    "params": "?",
+    "params_size": "small",
+    "medical_tuned": true,
+    "license": "unknown",
+    "license_type": "open-weights",
+    "hf": "franklu/pubmed_bert_squadv2",
+    "ollama": null,
+    "specialty": [
+      "bert-based"
+    ],
+    "usecase": "Open health LLM suitable for bert based tasks.",
+    "strength": "Bert based, biomedical, medical qa.",
+    "tags": [
+      "bert-based",
+      "biomedical",
+      "medical-qa"
+    ],
+    "featured": false
+  },
+  {
+    "id": "otar3088-cellate-ner-3class-pubmedbert-no-vague-baseline",
+    "name": "CeLLaTe ner 3class PubMedBERT no vague baseline",
+    "developer": "OTAR3088",
+    "params": "?",
+    "params_size": "small",
+    "medical_tuned": true,
+    "license": "unknown",
+    "license_type": "open-weights",
+    "hf": "OTAR3088/CeLLaTe-ner-3class-PubMedBERT-no-vague-baseline",
+    "ollama": null,
+    "specialty": [
+      "bert-based"
+    ],
+    "usecase": "Open health LLM suitable for bert based tasks.",
+    "strength": "Bert based, biomedical, ner.",
+    "tags": [
+      "bert-based",
+      "biomedical",
+      "ner"
+    ],
+    "featured": false
+  },
+  {
+    "id": "pdbeurope-biomednlp-pubmedbert-proteinstructure-ner-v1.2",
+    "name": "BiomedNLP PubMedBERT ProteinStructure NER v1.2",
+    "developer": "PDBEurope",
+    "params": "?",
+    "params_size": "small",
+    "medical_tuned": true,
+    "license": "unknown",
+    "license_type": "open-weights",
+    "hf": "PDBEurope/BiomedNLP-PubMedBERT-ProteinStructure-NER-v1.2",
+    "ollama": null,
+    "specialty": [
+      "bert-based"
+    ],
+    "usecase": "Open health LLM suitable for bert based tasks.",
+    "strength": "Bert based, biomedical, ner.",
+    "tags": [
+      "bert-based",
+      "biomedical",
+      "ner"
+    ],
+    "featured": false
   }
 ]
